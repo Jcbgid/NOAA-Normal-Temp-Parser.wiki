@@ -1,1 +1,1 @@
-[Link Text](WikiPage)
+[https://github.com/Jcbgid/NOAA-Normal-Temp-Parser.wiki.git](WikiPage)
